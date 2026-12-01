@@ -1,8 +1,8 @@
 # dev-productivity-one-liner
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
-[![make.fun entry](https://make.fun/badge-entry.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
-[![make.fun live](https://make.fun/badge-live.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
+[![make.fun](https://make.fun/badge/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
+[![rank](https://make.fun/badge/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a/agitdut/dev-productivity-one-liner/rank.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
+[![reward](https://make.fun/badge/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a/agitdut/dev-productivity-one-liner/reward.svg)](https://make.fun/bounty/u-hamsyh-the-dev-productivity-one-liner-contest-da80883a)
 
 The sharpest single line about developer productivity — a joke about dev work
 that is true, specific, and easy to repeat out loud.
